@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkyCast | Beautiful Weather. Instantly.</title>
+
+    <meta name="description" content="Modern premium weather application built with Vanilla JavaScript">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="animated-bg"></div>
+    <div class="gradient-overlay"></div>
+
+    <!-- Floating Blobs -->
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-cloud-sun"></i>
+            <span>SkyCast</span>
+        </div>
+
+        
+
+    </header>
+
+    <!-- Main -->
+    <main class="wrapper">
+
+        <!-- Hero -->
+        <section class="hero">
+
+            <h1>
+                Know the Weather.
+                <span> Before You Go.</span>
+            </h1>
+
+            <p>
+                Accurate forecasts, real-time conditions, and a beautifully crafted experience for every city.
+            </p>
+
+        </section>
+
+        <!-- Search -->
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-location-dot search-icon"></i>
+
+                <input
+type="text"
+id="cityInput"
+placeholder="Search any city in the world..."
+autocomplete="off"
+spellcheck="false"
+maxlength="50">
+
+                <button id="searchBtn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Loading -->
+        <section id="loading" class="loading hidden">
+
+            <div class="spinner"></div>
+
+            <p>Fetching latest weather...</p>
+
+        </section>
+
+        <!-- Error -->
+        <section id="error" class="error hidden"></section>
+
+        <!-- Dashboard -->
+        <section id="weatherContainer" class="dashboard hidden">
+
+            <!-- Left -->
+            <div class="current-card glass">
+
+                <div class="current-top">
+
+                    <div>
+
+                        <h2 id="city">
+                            --
+                        </h2>
+
+                        <p id="country">
+                            --
+                        </p>
+
+                    </div>
+
+                    <img
+                        id="icon"
+                        src=""
+                        alt="Weather Icon">
+
+                </div>
+
+                <div class="temperature">
+
+                    <h1 id="temp">
+                        --
+                    </h1>
+
+                    <p id="condition">
+                        --
+                    </p>
+
+                </div>
+
+                <div class="date-time">
+
+                    <div>
+
+                        <small>Date</small>
+
+                        <h4 id="date">
+                            --
+                        </h4>
+
+                    </div>
+
+                    <div>
+
+                        <small>Local Time</small>
+
+                        <h4 id="time">
+                            --
+                        </h4>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right -->
+            <div class="highlights">
+
+                <div class="glass card">
+                    <i class="fa-solid fa-temperature-half"></i>
+                    <span>Feels Like</span>
+                    <h3 id="feelsLike">--</h3>
+                </div>
+
+                <div class="glass card">
+                    <i class="fa-solid fa-droplet"></i>
+                    <span>Humidity</span>
+                    <h3 id="humidity">--</h3>
+                </div>
+
+                <div class="glass card">
+                    <i class="fa-solid fa-wind"></i>
+                    <span>Wind</span>
+                    <h3 id="wind">--</h3>
+                </div>
+
+                <div class="glass card">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <span>Pressure</span>
+                    <h3 id="pressure">--</h3>
+                </div>
+
+                <div class="glass card">
+                    <i class="fa-solid fa-eye"></i>
+                    <span>Visibility</span>
+                    <h3 id="visibility">--</h3>
+                </div>
+
+                <div class="glass card">
+                    <i class="fa-solid fa-cloud"></i>
+                    <span>Clouds</span>
+                    <h3 id="clouds">--</h3>
+                </div>
+
+                <div class="glass card">
+                    <i class="fa-solid fa-sun"></i>
+                    <span>Sunrise</span>
+                    <h3 id="sunrise">--</h3>
+                </div>
+
+                <div class="glass card">
+                    <i class="fa-solid fa-moon"></i>
+                    <span>Sunset</span>
+                    <h3 id="sunset">--</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            © 2026 SkyCast
+        </p>
+        
+    </footer>
+
+    <script src="sky.js"></script>
+
+</body>
+
+</html>
